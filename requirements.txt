@@ -1,0 +1,2 @@
+# Argus Backend — Python Dependencies
+paho-mqtt>=2.0.0
